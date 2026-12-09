@@ -1,0 +1,3 @@
+interface:
+  display_name: "需求开发自测"
+  short_description: "开发后验证、修复问题并复测"
