@@ -1,6 +1,6 @@
 # Awesome-MCP
 
-精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Godot 游戏开发、Blender 创作、像素美术、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
+精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Godot 游戏开发、Blender 创作、像素美术、视频后期、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
 
 > 这是社区项目清单，不代表与所列项目存在官方合作或背书。使用前请阅读各项目的文档、许可证和安全说明。
 
@@ -30,13 +30,18 @@
 
 ### Blender 与 3D 创作
 
-- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — 将 Blender 连接到 AI 助手，可通过提示词辅助 3D 建模、创建场景和编辑场景内容。
+- [MCP for Blender（原 Blender MCP）](https://github.com/ahujasid/mcp-for-blender) — 将 Blender 连接到 AI 助手，可通过提示词辅助 3D 建模、创建场景和编辑场景内容。旧仓库地址 [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) 已重定向到此项目。
 - [MeshMuse](https://github.com/liebridunin1973/meshmuse) — 用户推荐的 Blender/3D MCP 项目；目前该 GitHub 地址返回 404，项目能力暂无法核实。
 - [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) — 使用 Rust 实现的 Blender MCP 服务，为 AI 助手提供与 Blender 交互的工具。
 
 ### 创意与设计工具
 
 - [Photoshop MCP](https://github.com/alisaitteke/photoshop-mcp) — 将 Adobe Photoshop 的操作能力接入 MCP，可从支持的 AI 客户端调用 Photoshop 功能并完成图像编辑工作流。具体工具和运行要求请查看上游文档。
+
+### 视频后期制作
+
+- [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) — DaVinci Resolve Studio 的 MCP 集成，可让 AI 助手通过 MCP 调用 Resolve 工作流。
+- [Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp) — 面向 Adobe Premiere Pro 的本地优先 MCP 服务，通过本机 CEP 桥接连接 Claude、Codex、Cursor 等客户端。
 
 ### 像素美术
 
