@@ -1,6 +1,6 @@
 # Awesome-MCP
 
-精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Godot 游戏开发、Blender 创作、像素美术、视频后期、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
+精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Godot 游戏开发、Blender 创作、像素美术、音频与音乐、视频后期、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
 
 > 这是社区项目清单，不代表与所列项目存在官方合作或背书。使用前请阅读各项目的文档、许可证和安全说明。
 
@@ -42,6 +42,21 @@
 
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) — DaVinci Resolve Studio 的 MCP 集成，可让 AI 助手通过 MCP 调用 Resolve 工作流。
 - [Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp) — 面向 Adobe Premiere Pro 的本地优先 MCP 服务，通过本机 CEP 桥接连接 Claude、Codex、Cursor 等客户端。
+- [Shotcut MCP](https://github.com/matrodrigs/shotcut-mcp) — 面向 Shotcut 项目的事务型 MCP 服务，支持创建、编辑、校验、预览和渲染视频项目。
+
+### 音频与音乐创作
+
+- [MCP Muse](https://github.com/alextrzyna/mcp-muse) — 为 AI Agent 提供音乐创作相关能力；具体工具与运行要求请查看项目文档。
+- [SFXMint MCP](https://github.com/sfxmint/sfxmint-mcp) — 搜索、试听和获取可免费用于应用与游戏的 CC0 音效，支持 WAV 和 MP3。
+- [Orb Audio](https://github.com/stdevMac/orb-audio) — 面向 AI Agent 的文本转音效引擎，通过结构化规格生成 48 kHz 音频。
+- [16bits Audio MCP](https://github.com/Matuyuhi/16bits-audio-mcp) — 使用 Zig 实现的轻量 MCP 服务，为游戏生成 16-bit WAV 格式的背景音乐、音效和提示音。
+- [Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp) — 本地 AI 音频生成工具，可创作带人声歌曲、背景音乐和音效，并通过 MCP 接入客户端。
+
+### 游戏音频与中间件
+
+- [FMOD Studio MCP](https://github.com/EYamanS/fmod-studio-mcp) — 通过 FMOD Studio 脚本终端连接并操作 FMOD Studio，提供对应 Scripting API 的 MCP 工具。
+- [Wwise-MCP](https://github.com/BilkentAudio/Wwise-MCP) — 通过 WAAPI 连接 Wwise Authoring，让 AI 客户端自动化和编排 Wwise 工作流。
+- [UE-AUDIO-MCP](https://github.com/koshimazaki/UE-AUDIO-MCP) — 面向 Unreal Engine 的游戏音频系统生成工具，覆盖 Wwise、MetaSounds 和 Blueprint 工作流。
 
 ### 像素美术
 
