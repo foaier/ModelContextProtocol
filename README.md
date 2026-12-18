@@ -1,6 +1,6 @@
 # Awesome-MCP
 
-精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Blender 创作、像素美术、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
+精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Godot 游戏开发、Blender 创作、像素美术、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
 
 > 这是社区项目清单，不代表与所列项目存在官方合作或背书。使用前请阅读各项目的文档、许可证和安全说明。
 
@@ -16,6 +16,17 @@
 - [Unity MCP（CoplayDev）](https://github.com/CoplayDev/unity-mcp) — 将 AI 助手连接到 Unity Editor，可管理资源、操作场景、编辑脚本并自动化 Unity 工作流。
 - [Unity-MCP（IvanMurzak）](https://github.com/IvanMurzak/Unity-MCP) — 面向 Unity Engine 的 AI 开发与测试工具集，提供 MCP 工具、CLI 和 Skills，支持扩展 Unity 方法为 AI 可调用工具。
 - [MCP for Unity（CoderGamester）](https://github.com/CoderGamester/mcp-unity) — Unity Editor MCP 插件，可连接 Cursor、Claude Code、Codex、Windsurf 等 AI 开发工具。
+
+### Godot 与游戏开发
+
+- [godot-mcp（Coding-Solo）](https://github.com/Coding-Solo/godot-mcp) — 提供启动 Godot 编辑器、运行项目和读取调试输出等工具。
+- [godot-ai（hi-godot）](https://github.com/hi-godot/godot-ai) — 面向 Godot Engine 的 MCP 服务与 AI 工具集，提供简化的安装和使用体验。
+- [Godot-MCP（IvanMurzak）](https://github.com/IvanMurzak/Godot-MCP) — 使用 C# 为 Godot Editor 提供 AI 工具，并支持连接 ai-game.dev 云服务。
+- [Godot MCP Toolkit](https://github.com/NPGameDev/godot-mcp-toolkit) — Godot 4.2+ 编辑器插件，通过 MCP 操作场景、脚本、节点和 Playtest，并支持用 GDScript 扩展工具。
+- [godot-mcp-runtime（Erodenn）](https://github.com/Erodenn/godot-mcp-runtime) — 使用 TypeScript 实现的轻量 MCP 服务，可驱动 Godot 4.x 游戏引擎。
+- [godot-mcp（hybridindie）](https://github.com/hybridindie/godot-mcp) — 由 Godot 插件和 MCP 服务组成，可让 AI Agent 操作运行中的 Godot 编辑器。
+- [godot-mcp-runtime（satelliteofloveabout）](https://github.com/satelliteofloveabout/godot-mcp-runtime) — 用户推荐的 Godot MCP 项目；目前该 GitHub 地址返回 404，项目能力暂无法核实。
+- [meow-godot-mcp](https://github.com/MeowMeowZi/meow-godot-mcp) — 使用零依赖 GDExtension 插件实现的 Godot MCP 服务，用于 AI 驱动的编辑器控制。
 
 ### Blender 与 3D 创作
 
