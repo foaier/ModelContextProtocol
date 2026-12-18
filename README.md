@@ -1,0 +1,61 @@
+# Awesome-MCP
+
+精选 MCP（Model Context Protocol）服务器与工具合集，覆盖浏览器自动化、Unity 与 Blender 创作、像素美术、创意工具和业务集成。这里收录本仓库维护的项目，也整理值得关注的上游开源项目；条目按用途分类，方便快速找到合适的 MCP。
+
+> 这是社区项目清单，不代表与所列项目存在官方合作或背书。使用前请阅读各项目的文档、许可证和安全说明。
+
+## 收录项目
+
+### 浏览器自动化与调试
+
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools 官方团队维护的 MCP 服务，让 AI 编程助手控制并检查正在运行的 Chrome，可用于浏览器自动化、调试、网络分析和性能诊断。
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Microsoft 的 Playwright MCP 服务，通过结构化的页面可访问性信息让 AI 与网页交互，适用于浏览器操作、页面探索和自动化测试。
+
+### Unity 与游戏开发
+
+- [Unity MCP（CoplayDev）](https://github.com/CoplayDev/unity-mcp) — 将 AI 助手连接到 Unity Editor，可管理资源、操作场景、编辑脚本并自动化 Unity 工作流。
+- [Unity-MCP（IvanMurzak）](https://github.com/IvanMurzak/Unity-MCP) — 面向 Unity Engine 的 AI 开发与测试工具集，提供 MCP 工具、CLI 和 Skills，支持扩展 Unity 方法为 AI 可调用工具。
+- [MCP for Unity（CoderGamester）](https://github.com/CoderGamester/mcp-unity) — Unity Editor MCP 插件，可连接 Cursor、Claude Code、Codex、Windsurf 等 AI 开发工具。
+
+### Blender 与 3D 创作
+
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — 将 Blender 连接到 AI 助手，可通过提示词辅助 3D 建模、创建场景和编辑场景内容。
+- [MeshMuse](https://github.com/liebridunin1973/meshmuse) — 用户推荐的 Blender/3D MCP 项目；目前该 GitHub 地址返回 404，项目能力暂无法核实。
+- [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) — 使用 Rust 实现的 Blender MCP 服务，为 AI 助手提供与 Blender 交互的工具。
+
+### 创意与设计工具
+
+- [Photoshop MCP](https://github.com/alisaitteke/photoshop-mcp) — 将 Adobe Photoshop 的操作能力接入 MCP，可从支持的 AI 客户端调用 Photoshop 功能并完成图像编辑工作流。具体工具和运行要求请查看上游文档。
+
+### 像素美术
+
+- [Pixelbolt](https://github.com/skulitom/Pixelbolt) — 面向 AI Agent 的像素画与动画工具包，支持通过 JSON 配方生成 PNG、APNG 和精灵图集，并提供 CLI、MCP 服务和本地 Studio。
+- [Aseprite MCP](https://github.com/diivi/aseprite-mcp) — 面向 Aseprite API 的 MCP 服务，可将像素画编辑器能力接入 AI 工作流。
+- [Aseprite MCP Live](https://github.com/greenlogs/aseprite-mcp-live) — 支持实时读取和编辑 Aseprite 未保存画布、预览图像、撤销重做与基础动画，也提供 CLI 批处理能力。
+
+### 业务与开发工作流
+
+- [TapdWeComMcpServer](./TapdWeComMcpServer/README.md) — 本仓库维护的 C# MCP 项目，将企业微信智能机器人长连接、TAPD 需求查询与 Codex Desktop 会话桥接起来。可通过企微文本消息触发固定的 Codex 会话，并把任务结果回传到原会话。
+
+## 项目导航
+
+本仓库采用集合仓库结构，每个 MCP 项目放在独立子目录中：
+
+```text
+ModelContextProtocol/
+└── TapdWeComMcpServer/
+    ├── README.md
+    └── TapdWeComMcpServer.csproj
+```
+
+本仓库维护的项目各自放在独立子目录中，并维护自己的使用说明。请从对应子项目的 README 查看配置、安装、运行方式及当前限制；清单中的外部项目请查看其上游仓库。
+
+## 收录与维护约定
+
+新增条目时，请提供：
+
+- 项目名称和可访问的项目链接。
+- 一句话说明它提供的 MCP 能力及主要使用场景。
+- 合适的分类；本仓库内维护的项目优先链接到对应子目录 README。
+
+描述应以项目自身文档为准。项目状态、工具能力和安装步骤可能随上游更新，使用前请回到原项目核实。
