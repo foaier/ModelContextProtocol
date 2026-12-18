@@ -1,0 +1,38 @@
+{
+  "captured_at": "2026-12-18",
+  "repository_hosts": [
+    "github.com",
+    "gitlab.com",
+    "gitee.com",
+    "codeberg.org",
+    "bitbucket.org",
+    "gitlab.com.cn"
+  ],
+  "filter": "仅保留目录条目中明确指向 GitHub、GitLab、Gitee、Codeberg 或 Bitbucket 仓库路径（至少包含组织/用户和仓库名）的 URL；其余官网、SSE、文档和托管入口不收录。",
+  "mcp_market": {
+    "api": "https://mcpmarket.cn/api/servers?page=1&per_page=100000",
+    "listed": 89694,
+    "with_repository_url": 89631,
+    "unique_repository_urls": 89575
+  },
+  "modelscope": {
+    "api": "PUT https://www.modelscope.cn/api/v1/dolphin/mcpServers",
+    "listed_reported": 13443,
+    "records_swept": 5941,
+    "with_repository_url": 5218,
+    "unique_repository_urls": 5077,
+    "note": "未能全量导出：接口报告约 13,443 条，但单个筛选条件最多返回 300 条。当前按各分类抓取第一页并去重，获得 5,941 条目录记录，其中 5,218 条含符合规则的代码托管仓库 URL；因此该 CSV 是已捕获的可确认源码条目，不能视为 ModelScope 全量目录。",
+    "complete": false,
+    "records_with_description": 2939,
+    "records_without_description": 2279
+  },
+  "merged": {
+    "rows": 91273,
+    "unique_repository_urls": 91273
+  },
+  "files": [
+    "mcp-market-open-source.csv",
+    "modelscope-open-source.csv",
+    "open-source-mcp-repositories.csv"
+  ]
+}
