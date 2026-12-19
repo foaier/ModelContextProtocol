@@ -32,6 +32,10 @@
 - [godot-mcp-runtime（satelliteofloveabout）](https://github.com/satelliteofloveabout/godot-mcp-runtime) — 用户推荐的 Godot MCP 项目；目前该 GitHub 地址返回 404，项目能力暂无法核实。
 - [meow-godot-mcp](https://github.com/MeowMeowZi/meow-godot-mcp) — 使用零依赖 GDExtension 插件实现的 Godot MCP 服务，用于 AI 驱动的编辑器控制。
 
+### 游戏 UI 设计与参考
+
+- [GamRef MCP](https://github.com/itsjcole/gamref-mcp) — 通过托管 MCP 搜索真实发行游戏界面、设计规范和组件，辅助游戏 UI 设计与素材制作；需要 GamRef Pro。此 GitHub 仓库只提供 MCP 安装与连接元数据，不包含服务端或界面库源码；另有 [Antigravity 插件仓库](https://github.com/itsjcole/gamref-plugin)，包含插件规则、Skills 和资源。
+
 ### Blender 与 3D 创作
 
 - [MCP for Blender（原 Blender MCP）](https://github.com/ahujasid/mcp-for-blender) — 将 Blender 连接到 AI 助手，可通过提示词辅助 3D 建模、创建场景和编辑场景内容。旧仓库地址 [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) 已重定向到此项目。
@@ -69,6 +73,7 @@
 ### 像素美术
 
 - [Pixelbolt](https://github.com/skulitom/Pixelbolt) — 面向 AI Agent 的像素画与动画工具包，支持通过 JSON 配方生成 PNG、APNG 和精灵图集，并提供 CLI、MCP 服务和本地 Studio。
+- [pixelfx](https://github.com/patch-gg/pixelfx) — 收录 244 种可实时预览、调色和导出精灵表的像素美术特效与动画，并提供 Claude Code Skill，帮助创作和迭代新的像素特效；这是创作工具与 Skill，不是 MCP 服务。
 - [Aseprite MCP](https://github.com/diivi/aseprite-mcp) — 面向 Aseprite API 的 MCP 服务，可将像素画编辑器能力接入 AI 工作流。
 - [Aseprite MCP Live](https://github.com/greenlogs/aseprite-mcp-live) — 支持实时读取和编辑 Aseprite 未保存画布、预览图像、撤销重做与基础动画，也提供 CLI 批处理能力。
 
